@@ -1,0 +1,21 @@
+{
+  "name": "xhs-auto-poster",
+  "version": "0.1.0",
+  "description": "Lightweight Xiaohongshu normal-note auto poster for low-memory servers",
+  "main": "src/post_note.js",
+  "scripts": {
+    "post:dry": "node src/post_note.js --title \"测试\" --content \"dry-run\"",
+    "post:real": "node src/post_note.js --title \"真实发布\" --content \"real publish\" --publish"
+  },
+  "keywords": [
+    "xiaohongshu",
+    "puppeteer",
+    "automation",
+    "chromium"
+  ],
+  "author": "flan",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^24.37.3"
+  }
+}

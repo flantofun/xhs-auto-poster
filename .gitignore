@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+.DS_Store
+cookies*
+*.png
+!assets/.gitkeep
+!assets/xhs_default.png
+
+__pycache__/
+*.tgz
