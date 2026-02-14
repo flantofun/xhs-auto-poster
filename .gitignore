@@ -9,3 +9,5 @@ cookies*
 
 __pycache__/
 *.tgz
+
+check_github_login*.js
